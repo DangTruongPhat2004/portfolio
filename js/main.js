@@ -29,7 +29,6 @@ function render() {
 }
 
 function tick() {
-    console.log((endTime - Date.now()) / 1000);
   // TODO 2: tính lại secondsLeft từ endTime (công thức bạn tự viết ở A4c)
   const now = Date.now();
   secondsLeft = Math.ceil((endTime - now) / 1000);
